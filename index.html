@@ -47,7 +47,7 @@
       }
 
       .link_contato {
-        text-decoration: nome;
+        text-decoration: none;
         color: #60afe3;
       }
 
@@ -97,12 +97,22 @@
         border: 0.5px #3498db solid;
       }
 
-      /*
-      .secao_experiencia {
-        color: purple !important;
-        border-top: 5px #3498db solid !important;
+      @media (min-width: 600px) {
+        body {
+          background-color: yellow;
+        }
+
+        .separador {
+          border: 0.5px red solid;
+        }
       }
-      */
+
+      @media (max-width: 800px) {
+        .container_informacao_contato {
+          flex-direction: column;
+          
+        }
+      }
     </style>
   </head>
   <body>
@@ -129,14 +139,17 @@
           LinkedIn:
           <a
             class="link_contato"
-            href="linkedin.com/in/mariasilva"
+            href="https://linkedin.com/in/mariasilva"
             target="_blank"
             >linkedin.com/in/mariasilva</a
           >
         </p>
         <p class="informacao_contato">
           Github:
-          <a class="link_contato" href="github.com/maria-silva" target="_blank"
+          <a
+            class="link_contato"
+            href="https://github.com/maria-silva"
+            target="_blank"
             >maria-silva</a
           >
         </p>
